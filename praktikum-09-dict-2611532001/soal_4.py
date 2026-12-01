@@ -9,7 +9,7 @@ for student in submitteds:
         sets[student] = 1
 
 print(f"Submitted: {len(sets)} students")
-print(f"Not submitted: {len(students) - len(sets)}")
+print(f"Not submitted: {len(students) - len(sets)} students")
 
 for student in students:
     if student not in sets:
